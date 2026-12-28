@@ -10,9 +10,7 @@ Bài tập môn **Cơ sở và Ứng dụng IoT**
 - `weather_ml.py` — Module lấy dữ liệu thời tiết thời gian thực (Open-Meteo) và dự báo chuỗi thời gian (Ridge Regression).
 - `smart_home.ui` — File giao diện thiết kế bằng Qt Designer.
 - `ui_smart_home.py` — File Python sinh tự động từ `smart_home.ui` bằng `pyuic5`.
-- `logo_hcmute.png` — Logo trường HCMUTE.
 - `icons/` — Bộ 8 icon PNG trạng thái BẬT/TẮT của 4 thiết bị.
-- `requirements.txt` — Danh sách thư viện Python cần cài đặt.
 
 ## Hướng dẫn chạy
 ```bash
