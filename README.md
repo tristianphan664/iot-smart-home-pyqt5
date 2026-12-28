@@ -1,14 +1,9 @@
 # Hệ thống Điều khiển 4 Thiết bị IoT & Theo dõi Thời tiết TP. HCM (Python & PyQt5)
 
-Bài tập cá nhân môn **Cơ sở và Ứng dụng IoT** — Trường Đại học Sư phạm Kỹ thuật TP. Hồ Chí Minh (HCMUTE).
+Bài tập môn **Cơ sở và Ứng dụng IoT** 
 
 - **Sinh viên thực hiện:** Phan Thị Thanh Tuyền
 - **MSSV:** 24119212
-
-## Tính năng chính
-1. **Điều khiển 4 thiết bị (ON/OFF):** Quạt, Máy lạnh, Đèn, Máy lọc không khí — có icon đổi trạng thái trực quan, nút **Bật tất cả / Tắt tất cả**, giao diện cố định không bị xô lệch khi bật/tắt.
-2. **Thông tin thời tiết TP. Hồ Chí Minh theo thời gian thực:** Lấy dữ liệu **Nhiệt độ**, **Độ ẩm** và **Tốc độ gió** từ REST API Open-Meteo (tự động chuyển sang chế độ mô phỏng Offline nếu mất mạng).
-3. **3 đồ thị song song theo mốc giờ thực tế:** Hiển thị trực tiếp các giờ gần nhất, vạch **`Hiện tại`**, và dự báo các giờ kế tiếp bằng mô hình Ridge Regression (NumPy).
 
 ## Cấu trúc thư mục
 - `main.py` — Chương trình chính PyQt5 (xử lý sự kiện, luồng nền `QThread`, `QTimer`, vẽ đồ thị Matplotlib).
