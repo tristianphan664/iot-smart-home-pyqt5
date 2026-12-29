@@ -3,14 +3,14 @@ import sys
 from datetime import datetime
 
 import matplotlib
-matplotlib.use("Qt5Agg")
+matplotlib.use("Qt5Agg") # chi dinh backend Qt5 cho Matplotlib
 import matplotlib.pyplot as plt
-from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas
+from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg as FigureCanvas # nhap FigureCanvasQTAgg de nhúng biểu đồ Matplotlib vào PyQt5
 from matplotlib.figure import Figure
 
-from PyQt5.QtCore import Qt, QThread, QTimer, pyqtSignal
-from PyQt5.QtGui import QPixmap
-from PyQt5.QtWidgets import QApplication, QMainWindow
+from PyQt5.QtCore import Qt, QThread, QTimer, pyqtSignal # nhap Qt, QThread, QTimer, pyqtSignal de su dung trong PyQt5
+from PyQt5.QtGui import QPixmap # nhap QPixmap de hien thi anh trong PyQt5
+from PyQt5.QtWidgets import QApplication, QMainWindow # nhap QApplication, QMainWindow de tao cua so chinh trong PyQt5
 
 from ui_smart_home import Ui_MainWindow
 from weather_ml import get_weather_and_forecast
@@ -58,7 +58,7 @@ class SmartHomeApp(QMainWindow):
         self.load_weather_async()
 
     def _setup_logo(self):
-        """Tải logo trường HCMUTE từ cùng thư mục với file main.py."""
+        """Tải logo trường từ cùng thư mục với file main.py."""
         base_dir = os.path.dirname(os.path.abspath(__file__))
         logo_path = os.path.join(base_dir, "logo_hcmute.png")
         if os.path.exists(logo_path):
@@ -138,7 +138,6 @@ class SmartHomeApp(QMainWindow):
 
         self.ui.btnAllOn.clicked.connect(lambda: self.set_all_devices(True))
         self.ui.btnAllOff.clicked.connect(lambda: self.set_all_devices(False))
-        self.ui.btnRefresh.clicked.connect(self.load_weather_async)
 
     def _setup_timers(self):
         """Thiết lập bộ đếm thời gian cập nhật đồng hồ (1s) và thời tiết (5 phút)."""
@@ -183,7 +182,6 @@ class SmartHomeApp(QMainWindow):
         """Khởi động luồng nền để lấy dữ liệu thời tiết mới mà không treo giao diện."""
         if self.worker is not None and self.worker.isRunning():
             return
-        self.ui.btnRefresh.setEnabled(False)
         self.ui.statusbar.showMessage("Đang cập nhật dữ liệu thời tiết TP. Hồ Chí Minh...")
 
         self.worker = WeatherWorker()
@@ -202,7 +200,6 @@ class SmartHomeApp(QMainWindow):
         )
 
         self.draw_charts(data)
-        self.ui.btnRefresh.setEnabled(True)
         self.ui.statusbar.showMessage(f"Đã cập nhật thời tiết TP. Hồ Chí Minh ({data['source']}).", 5000)
 
     def _plot_series(self, canvas, hist_times, pred_times, hist_vals, pred_vals, title, ylabel, hist_color, pred_color):

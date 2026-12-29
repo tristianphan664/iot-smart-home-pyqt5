@@ -128,19 +128,6 @@ QPushButton#btnAllOff {
     padding: 10px;
     min-height: 40px;
 }
-QPushButton#btnRefresh {
-    background-color: #0284c7;
-    color: #ffffff;
-    border: 1px solid #7dd3fc;
-    border-radius: 8px;
-    font-size: 13px;
-    font-weight: bold;
-    padding: 8px 16px;
-    min-height: 38px;
-}
-QPushButton#btnRefresh:disabled {
-    background-color: #64748b;
-}
 QStatusBar {
     background-color: #e2e8f0;
     color: #1e293b;
@@ -258,13 +245,6 @@ QStatusBar {
           </size>
          </property>
         </spacer>
-       </item>
-       <item>
-        <widget class="QPushButton" name="btnRefresh">
-         <property name="text">
-          <string>Cập nhật</string>
-         </property>
-        </widget>
        </item>
        <item>
         <widget class="QFrame" name="frameStudent">

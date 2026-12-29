@@ -124,19 +124,6 @@ class Ui_MainWindow(object):
 "    padding: 10px;\n"
 "    min-height: 40px;\n"
 "}\n"
-"QPushButton#btnRefresh {\n"
-"    background-color: #0284c7;\n"
-"    color: #ffffff;\n"
-"    border: 1px solid #7dd3fc;\n"
-"    border-radius: 8px;\n"
-"    font-size: 13px;\n"
-"    font-weight: bold;\n"
-"    padding: 8px 16px;\n"
-"    min-height: 38px;\n"
-"}\n"
-"QPushButton#btnRefresh:disabled {\n"
-"    background-color: #64748b;\n"
-"}\n"
 "QStatusBar {\n"
 "    background-color: #e2e8f0;\n"
 "    color: #1e293b;\n"
@@ -177,9 +164,6 @@ class Ui_MainWindow(object):
         self.headerLayout.addLayout(self.titleLayout)
         spacerItem = QtWidgets.QSpacerItem(20, 20, QtWidgets.QSizePolicy.Expanding, QtWidgets.QSizePolicy.Minimum)
         self.headerLayout.addItem(spacerItem)
-        self.btnRefresh = QtWidgets.QPushButton(self.frameHeader)
-        self.btnRefresh.setObjectName("btnRefresh")
-        self.headerLayout.addWidget(self.btnRefresh)
         self.frameStudent = QtWidgets.QFrame(self.frameHeader)
         self.frameStudent.setMinimumSize(QtCore.QSize(255, 68))
         self.frameStudent.setFrameShape(QtWidgets.QFrame.StyledPanel)
@@ -519,7 +503,6 @@ class Ui_MainWindow(object):
         self.lblLogo.setText(_translate("MainWindow", "LOGO"))
         self.lblTitle.setText(_translate("MainWindow", "HỆ THỐNG ĐIỀU KHIỂN THIẾT BỊ IoT & THEO DÕI THỜI TIẾT"))
         self.lblSubtitle.setText(_translate("MainWindow", "TP. Hồ Chí Minh • Đang cập nhật dữ liệu thời tiết..."))
-        self.btnRefresh.setText(_translate("MainWindow", "Cập nhật"))
         self.lblStudentName.setText(_translate("MainWindow", "Họ tên: Phan Thị Thanh Tuyền"))
         self.lblStudentId.setText(_translate("MainWindow", "MSSV: 24119212"))
         self.lblClock.setText(_translate("MainWindow", "--:--:-- | --/--/----"))
